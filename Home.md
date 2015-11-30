@@ -9,7 +9,7 @@ The auto-scale mechanism can be performed by the following steps
 
 **3.** Deploy the controller for vertical scaling by accessing the Monitor VM, opening a new terminal and putting the following commands:
 
->        $ python monitoring_scaling.py 
+>        $ python vertical_scaling.py
 
 **4.** To access the monitoring web interface, using a browser connect to http://IP:6868. The scaling decision is performed based on the average CPU utilization, so the memory quota value will not be described on the web interface. 
 
