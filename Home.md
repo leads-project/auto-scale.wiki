@@ -4,8 +4,7 @@ The auto-scale mechanism can be performed by the following steps
 
 **1.** Deploy UniMon to monitor all VMs on clouds.
 
-**2.** Activate the web server that will show graphs of the monitoring data in real-time by the following command:
->        $ ./web.sh
+**2.** Activate the web server from UniMon that will show graphs of the monitoring data in real-time
 
 **3.** Deploy the controller for vertical scaling by accessing the Monitor VM, opening a new terminal and putting the following commands:
 
